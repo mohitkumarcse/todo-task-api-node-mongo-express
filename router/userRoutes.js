@@ -60,7 +60,6 @@ route.post('/signin', async (req, res) => {
     const jwtSecretKey = process.env.JWT_SECRET_KEY;
 
     if (!jwtSecretKey) {
-      console.error('JWT_SECRET_KEY is missing in .env');
       return res.status(500).json({
         success: false,
         message: 'Internal Server Error'
